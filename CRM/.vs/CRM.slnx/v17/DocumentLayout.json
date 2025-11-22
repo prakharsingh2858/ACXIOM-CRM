@@ -1,0 +1,167 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\gullu\\OneDrive\\Desktop\\CRM\\CRM\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{26B784C5-FF2A-F768-B7AD-421BDE2A5118}|CRM\\CRM.csproj|c:\\users\\gullu\\onedrive\\desktop\\crm\\crm\\crm\\controllers\\searchcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{26B784C5-FF2A-F768-B7AD-421BDE2A5118}|CRM\\CRM.csproj|solutionrelative:crm\\controllers\\searchcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{26B784C5-FF2A-F768-B7AD-421BDE2A5118}|CRM\\CRM.csproj|c:\\users\\gullu\\onedrive\\desktop\\crm\\crm\\crm\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{26B784C5-FF2A-F768-B7AD-421BDE2A5118}|CRM\\CRM.csproj|solutionrelative:crm\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{26B784C5-FF2A-F768-B7AD-421BDE2A5118}|CRM\\CRM.csproj|c:\\users\\gullu\\onedrive\\desktop\\crm\\crm\\crm\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{26B784C5-FF2A-F768-B7AD-421BDE2A5118}|CRM\\CRM.csproj|solutionrelative:crm\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{26B784C5-FF2A-F768-B7AD-421BDE2A5118}|CRM\\CRM.csproj|c:\\users\\gullu\\onedrive\\desktop\\crm\\crm\\crm\\views\\search\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{26B784C5-FF2A-F768-B7AD-421BDE2A5118}|CRM\\CRM.csproj|solutionrelative:crm\\views\\search\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{26B784C5-FF2A-F768-B7AD-421BDE2A5118}|CRM\\CRM.csproj|c:\\users\\gullu\\onedrive\\desktop\\crm\\crm\\crm\\models\\searchresultviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{26B784C5-FF2A-F768-B7AD-421BDE2A5118}|CRM\\CRM.csproj|solutionrelative:crm\\models\\searchresultviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{26B784C5-FF2A-F768-B7AD-421BDE2A5118}|CRM\\CRM.csproj|c:\\users\\gullu\\onedrive\\desktop\\crm\\crm\\crm\\controllers\\reportcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{26B784C5-FF2A-F768-B7AD-421BDE2A5118}|CRM\\CRM.csproj|solutionrelative:crm\\controllers\\reportcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{26B784C5-FF2A-F768-B7AD-421BDE2A5118}|CRM\\CRM.csproj|c:\\users\\gullu\\onedrive\\desktop\\crm\\crm\\crm\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{26B784C5-FF2A-F768-B7AD-421BDE2A5118}|CRM\\CRM.csproj|solutionrelative:crm\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{26B784C5-FF2A-F768-B7AD-421BDE2A5118}|CRM\\CRM.csproj|c:\\users\\gullu\\onedrive\\desktop\\crm\\crm\\crm\\views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{26B784C5-FF2A-F768-B7AD-421BDE2A5118}|CRM\\CRM.csproj|solutionrelative:crm\\views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{26B784C5-FF2A-F768-B7AD-421BDE2A5118}|CRM\\CRM.csproj|c:\\users\\gullu\\onedrive\\desktop\\crm\\crm\\crm\\migrations\\20251121074059_sss.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{26B784C5-FF2A-F768-B7AD-421BDE2A5118}|CRM\\CRM.csproj|solutionrelative:crm\\migrations\\20251121074059_sss.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\gullu\\OneDrive\\Desktop\\CRM\\CRM\\CRM\\Views\\Search\\Index.cshtml",
+              "RelativeDocumentMoniker": "CRM\\Views\\Search\\Index.cshtml",
+              "ToolTip": "C:\\Users\\gullu\\OneDrive\\Desktop\\CRM\\CRM\\CRM\\Views\\Search\\Index.cshtml",
+              "RelativeToolTip": "CRM\\Views\\Search\\Index.cshtml",
+              "ViewState": "AgIAAE0AAAAAAAAAAAAswGYAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-21T12:44:19.414Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "SearchResultViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\gullu\\OneDrive\\Desktop\\CRM\\CRM\\CRM\\Models\\SearchResultViewModel.cs",
+              "RelativeDocumentMoniker": "CRM\\Models\\SearchResultViewModel.cs",
+              "ToolTip": "C:\\Users\\gullu\\OneDrive\\Desktop\\CRM\\CRM\\CRM\\Models\\SearchResultViewModel.cs",
+              "RelativeToolTip": "CRM\\Models\\SearchResultViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T12:40:38.319Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "SearchController.cs",
+              "DocumentMoniker": "C:\\Users\\gullu\\OneDrive\\Desktop\\CRM\\CRM\\CRM\\Controllers\\SearchController.cs",
+              "RelativeDocumentMoniker": "CRM\\Controllers\\SearchController.cs",
+              "ToolTip": "C:\\Users\\gullu\\OneDrive\\Desktop\\CRM\\CRM\\CRM\\Controllers\\SearchController.cs",
+              "RelativeToolTip": "CRM\\Controllers\\SearchController.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAxwAcAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T12:38:13.88Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ReportController.cs",
+              "DocumentMoniker": "C:\\Users\\gullu\\OneDrive\\Desktop\\CRM\\CRM\\CRM\\Controllers\\ReportController.cs",
+              "RelativeDocumentMoniker": "CRM\\Controllers\\ReportController.cs",
+              "ToolTip": "C:\\Users\\gullu\\OneDrive\\Desktop\\CRM\\CRM\\CRM\\Controllers\\ReportController.cs",
+              "RelativeToolTip": "CRM\\Controllers\\ReportController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T12:22:42.104Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\gullu\\OneDrive\\Desktop\\CRM\\CRM\\CRM\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "CRM\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\gullu\\OneDrive\\Desktop\\CRM\\CRM\\CRM\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "CRM\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-21T11:55:24.652Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Users\\gullu\\OneDrive\\Desktop\\CRM\\CRM\\CRM\\Views\\Account\\Login.cshtml",
+              "RelativeDocumentMoniker": "CRM\\Views\\Account\\Login.cshtml",
+              "ToolTip": "C:\\Users\\gullu\\OneDrive\\Desktop\\CRM\\CRM\\CRM\\Views\\Account\\Login.cshtml",
+              "RelativeToolTip": "CRM\\Views\\Account\\Login.cshtml",
+              "ViewState": "AgIAABIAAAAAAAAAAAAUwBkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-21T09:29:12.94Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "C:\\Users\\gullu\\OneDrive\\Desktop\\CRM\\CRM\\CRM\\Views\\Account\\Register.cshtml",
+              "RelativeDocumentMoniker": "CRM\\Views\\Account\\Register.cshtml",
+              "ToolTip": "C:\\Users\\gullu\\OneDrive\\Desktop\\CRM\\CRM\\CRM\\Views\\Account\\Register.cshtml",
+              "RelativeToolTip": "CRM\\Views\\Account\\Register.cshtml",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAAADgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-21T09:10:12.617Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "site.css",
+              "DocumentMoniker": "C:\\Users\\gullu\\OneDrive\\Desktop\\CRM\\CRM\\CRM\\wwwroot\\css\\site.css",
+              "RelativeDocumentMoniker": "CRM\\wwwroot\\css\\site.css",
+              "ToolTip": "C:\\Users\\gullu\\OneDrive\\Desktop\\CRM\\CRM\\CRM\\wwwroot\\css\\site.css",
+              "RelativeToolTip": "CRM\\wwwroot\\css\\site.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAJQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-11-21T08:08:59.789Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "20251121074059_sss.cs",
+              "DocumentMoniker": "C:\\Users\\gullu\\OneDrive\\Desktop\\CRM\\CRM\\CRM\\Migrations\\20251121074059_sss.cs",
+              "RelativeDocumentMoniker": "CRM\\Migrations\\20251121074059_sss.cs",
+              "ToolTip": "C:\\Users\\gullu\\OneDrive\\Desktop\\CRM\\CRM\\CRM\\Migrations\\20251121074059_sss.cs",
+              "RelativeToolTip": "CRM\\Migrations\\20251121074059_sss.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T07:41:00.988Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
